@@ -1,0 +1,6 @@
+{
+  "name": "Go & Grab",
+  "description": "Complete multi-sided food delivery platform with a 18-page consumer website, Customer, Vendor, and Rider mobile apps, and a centralized Admin Operations Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
